@@ -151,7 +151,7 @@ input[type="checkbox"]{width:22px;height:22px;min-height:22px}
     <div class="kicker">Install • Pick your device</div>
     <h2>Put Phoenix on your bar</h2>
     <p>Tap your device below and follow the steps exactly. It takes about a minute. No App Store, no payment, no download file to hunt for — your browser turns this page into an app.</p>
-    <div class="notice" style="margin-bottom:14px"><strong>Reading this as a downloaded file?</strong> Plain limits: Chrome blocks the <strong>microphone</strong>, the <strong>clipboard</strong>, and <strong>“Install page as app”</strong> on a downloaded local file — those three need the hosted link instead. If you want voice, installing, or one-tap copying, open the hosted Phoenix here: <a href="https://muse.ai/s/phoenix-for-anyone-app-xhxf6xxxlxq8icgx0/quJ4dcdnE12RGAZTXcjKsaQKHm-RvD-x2vjayVEC6ko">muse.ai/s/phoenix-for-anyone-app</a> — everything else on this page works right in the file.</div>
+    <div class="notice" style="margin-bottom:14px"><strong>Reading this as a downloaded file?</strong> The <strong>microphone</strong>, the <strong>clipboard</strong>, and <strong>Install</strong> work on the hosted page — Chrome blocks those three on a downloaded local file. Open the hosted Phoenix here: <a href="https://brittneygates.github.io/phoenix-for-anyone/">brittneygates.github.io/phoenix-for-anyone</a> — the mic, clipboard, and Install all work there. Everything else on this page works right in the file.</div>
     <div class="tabs" role="tablist">
       <button class="tab active" data-os="mac">💻 Mac — Dock</button>
       <button class="tab" data-os="iphone">📱 iPhone / iPad</button>
@@ -355,7 +355,7 @@ input[type="checkbox"]{width:22px;height:22px;min-height:22px}
       <button class="btn btn-gold" id="handoffBtn">📋 Copy handoff for Phoenix</button>
       <button class="btn btn-ghost" id="downloadBtn">Download plan</button>
     </div>
-    <p class="small" id="voiceStatus" style="margin-top:8px">Voice control uses your browser's speech recognition &amp; voice where available — it needs the microphone, so use the <a href="https://muse.ai/s/phoenix-for-anyone-app-xhxf6xxxlxq8icgx0/quJ4dcdnE12RGAZTXcjKsaQKHm-RvD-x2vjayVEC6ko">hosted link</a> if you're reading a downloaded file (Chrome blocks the mic there). Tap Talk, allow the mic, and speak — or say “briefing”, “study”, “sales”, “money” or “job” and Phoenix jumps to it. The voice check below is separate: it checks your words plus volume — it is not proof of identity; your passcode is the real lock.</p>
+    <p class="small" id="voiceStatus" style="margin-top:8px">Voice control uses your browser's speech recognition &amp; voice where available — it needs the microphone, so use the <a href="https://brittneygates.github.io/phoenix-for-anyone/">hosted page at brittneygates.github.io/phoenix-for-anyone</a> if you're reading a downloaded file (Chrome blocks the mic on a downloaded file, but the mic works on the hosted page). Tap Talk, allow the mic, and speak — or say “briefing”, “study”, “sales”, “money” or “job” and Phoenix jumps to it. The voice check below is separate: it checks your words plus volume — it is not proof of identity; your passcode is the real lock.</p>
     <div class="output hidden" id="planOut" style="margin-top:16px" tabindex="-1" aria-live="polite" role="status" aria-label="Your plan"></div>
     <div class="notice" style="margin-top:16px">
       <strong>The approval step — you stay in control:</strong> This Phoenix plans, coaches, drafts, budgets and organizes right here. Sending a real email or text, posting to a live store, checking a live inbox or calendar, or paying and moving money always stops at your approval first — Phoenix shows you the finished draft, and nothing goes out until you tap send or pay in that service yourself. Schoolwork is coaching and notes in your own words — you write and submit your own work.
@@ -438,7 +438,7 @@ input[type="checkbox"]{width:22px;height:22px;min-height:22px}
         <button class="btn btn-gold" id="verifyBtn">Run my voice check</button>
         <button class="btn btn-ghost" id="removeVpBtn">Remove voice check</button>
       </div>
-      <p class="small" id="vpStatus" style="margin-top:10px">Not enrolled yet. Record the same passphrase three times to enroll. Voice needs the microphone — on a downloaded file Chrome blocks the mic, so use the <a href="https://muse.ai/s/phoenix-for-anyone-app-xhxf6xxxlxq8icgx0/quJ4dcdnE12RGAZTXcjKsaQKHm-RvD-x2vjayVEC6ko">hosted link</a> for voice. If voice isn't available in your browser, Phoenix checks the typed passphrase words instead — and your passcode always works on its own.</p>
+      <p class="small" id="vpStatus" style="margin-top:10px">Not enrolled yet. Record the same passphrase three times to enroll. Voice needs the microphone — on a downloaded file Chrome blocks the mic, so use the <a href="https://brittneygates.github.io/phoenix-for-anyone/">hosted page at brittneygates.github.io/phoenix-for-anyone</a> for voice — the mic works on the hosted page. If voice isn't available in your browser, Phoenix checks the typed passphrase words instead — and your passcode always works on its own.</p>
     </div>
     <div class="card" id="vault">
       <div class="kicker">Private vault • Passcode-locked</div>
@@ -904,7 +904,7 @@ function listenForPhrase(cb){
 }
 function typedPassphraseFallback(){
   // In-page fallback only — use the passphrase field itself as the typed check; no browser dialogs anywhere in this app.
-  vpSetStatus('Voice recognition not available in this browser right now — checking the typed passphrase in the box above instead. For the full voice check (words plus volume), open the hosted link in Chrome/Edge with mic allowed.');
+  vpSetStatus('Voice recognition not available in this browser right now — checking the typed passphrase in the box above instead. For the full voice check (words plus volume), open the hosted page at brittneygates.github.io/phoenix-for-anyone in Chrome/Edge with mic allowed — the mic works on the hosted page.');
   return vpTarget();
 }
 document.getElementById('enrollBtn').addEventListener('click',function(){
